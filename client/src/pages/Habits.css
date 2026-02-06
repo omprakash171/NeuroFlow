@@ -1,0 +1,230 @@
+.habits-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.habits-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.habits-header h1 {
+  font-size: 1.5rem;
+}
+
+.habits-subtitle {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 2px;
+}
+
+/* Grid */
+.habits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+/* Habit Card */
+.habit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+}
+
+.habit-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.habit-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.habit-info {
+  flex: 1;
+  min-width: 0;
+}
+.habit-info h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.habit-freq {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: capitalize;
+}
+
+.habit-card-actions {
+  display: flex;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.habit-card:hover .habit-card-actions {
+  opacity: 1;
+}
+
+/* Week Visualization */
+.habit-week {
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+}
+
+.week-day {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 2px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.week-day.logged {
+  color: #fff;
+}
+
+.week-day-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+/* Stats Row */
+.habit-stats-row {
+  display: flex;
+  gap: 12px;
+}
+
+.habit-stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+/* Log Button */
+.habit-log-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-success {
+  background: var(--success);
+  color: #fff;
+  border: none;
+  opacity: 0.7;
+}
+
+/* Form */
+.habit-form-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  padding: 20px;
+}
+
+.habit-form {
+  width: 100%;
+  max-width: 480px;
+  padding: 24px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.habit-form-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.habit-form-header h2 {
+  font-size: 1.15rem;
+}
+
+.icon-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.icon-option {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 2px solid var(--glass-border);
+  background: var(--glass-bg);
+  font-size: 1.1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.icon-option:hover {
+  border-color: var(--accent-primary);
+  transform: scale(1.1);
+}
+.icon-option.active {
+  border-color: var(--accent-primary);
+  background: rgba(99, 102, 241, 0.15);
+  transform: scale(1.1);
+}
+
+.habit-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+/* Empty */
+.habits-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 60px 20px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.habits-empty h3 {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 600px) {
+  .habits-grid {
+    grid-template-columns: 1fr;
+  }
+  .habit-card-actions {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,176 @@
+.achievements-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ach-header h1 {
+  font-size: 1.5rem;
+}
+.ach-subtitle {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 2px;
+}
+
+/* Progress */
+.ach-progress {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+.ach-progress-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+}
+
+.ach-progress-pct {
+  font-size: 1.4rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ach-progress-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ach-progress-bar {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--glass-border);
+  overflow: hidden;
+}
+
+.ach-progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: var(--accent-gradient);
+}
+
+/* Filters */
+.ach-filters {
+  display: flex;
+  gap: 6px;
+}
+
+/* Grid */
+.ach-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 14px;
+}
+
+/* Card */
+.achievement-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.achievement-card.earned {
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+.achievement-card.hidden-ach {
+  opacity: 0.6;
+}
+
+.ach-icon-wrapper {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ach-icon {
+  font-size: 1.5rem;
+}
+
+.ach-info {
+  flex: 1;
+  min-width: 0;
+}
+.ach-info h3 {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+.ach-info p {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+  line-height: 1.4;
+}
+
+.ach-meta {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+  align-items: center;
+}
+
+.ach-rarity {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.ach-xp {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.ach-earned-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: var(--success);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.ach-claim-btn {
+  flex-shrink: 0;
+}
+
+.ach-empty {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 60px 20px;
+  color: var(--text-muted);
+}
+
+.ach-empty h3 {
+  color: var(--text-secondary);
+}
+
+@media (max-width: 600px) {
+  .ach-grid {
+    grid-template-columns: 1fr;
+  }
+}
